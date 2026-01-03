@@ -1,0 +1,203 @@
+#aboutrec_main{
+display: block;
+position: relative; 
+width: 100%;
+justify-content: center;
+align-content: center ;
+height: 3714px;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+#menurec{
+position: absolute;
+height: 908px;
+left: 0px;
+top: 70px;
+z-index: -1;
+}
+
+#dummy{
+position: absolute;
+height: 908px;
+left: 0px;
+top: 1008px;
+}
+
+#imgs{
+position: absolute;
+height: 817.42px;;
+top: 1297px;
+}
+
+#detail{
+position: absolute; 
+height: 700px;
+left: 0px;
+top: 2177px;
+background: rgba(249, 241, 230, 0.6);
+font-family: Georgia;
+}
+
+
+#mytrip_about{
+position: absolute;
+height: 500px;
+left: 0px;
+top: 2877px;
+background: #7C6850;
+}
+
+
+
+#about_footer{
+top: 3377px;
+}
+
+
+
+@media only screen and (max-width: 600px) {
+  body {
+    font-size: xx-small;
+ }
+   
+#aboutrec_main{
+  height: 3000px;
+
+}
+
+
+#menurec{
+height: 350px;
+top: 30px;
+}
+
+
+#dummy{
+top: 370px;
+font-size: medium;
+}
+
+
+#imgs{
+  top: 750px;
+}
+
+
+#detail{
+  top: 1000px;
+  height: 1200px; 
+}
+
+#mytrip_about{
+  top: 2200px;
+}
+
+
+#about_footer{
+top: 2700px;
+}
+
+
+}
+
+
+@media only screen and (min-width: 768px) {
+  body {
+    font-size: medium;
+ }
+   
+#aboutrec_main{
+  height: 2700px;
+  
+}
+
+
+#menurec{
+height: 500px;
+top: 15px;
+}
+
+
+#dummy{
+top: 480px;
+font-size: medium;
+}
+
+
+#imgs{
+  top: 800px;
+}
+
+
+#detail{
+  top: 1300px;
+}
+
+#mytrip_about{
+  top: 2000px;
+}
+
+
+#about_footer{
+top: 2500px;
+}
+}
+
+@media only screen and (min-width: 1200px){
+
+#aboutrec_main{
+display: block;
+position: relative; 
+width: 100%;
+justify-content: center;
+align-content: center ;
+height: 3714px;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+#menurec{
+position: absolute;
+height: 908px;
+left: 0px;
+top: 70px;
+z-index: -1;
+}
+
+#dummy{
+position: absolute;
+height: 908px;
+left: 0px;
+top: 1008px;
+}
+
+#imgs{
+position: absolute;
+height: 817.42px;;
+top: 1297px;
+}
+
+#detail{
+position: absolute; 
+height: 700px;
+left: 0px;
+top: 2177px;
+background: rgba(249, 241, 230, 0.6);
+font-family: Georgia;
+}
+
+
+#mytrip_about{
+position: absolute;
+height: 500px;
+left: 0px;
+top: 2877px;
+background: #7C6850;
+}
+
+
+
+#about_footer{
+top: 3377px;
+
+}
+}

@@ -1,0 +1,374 @@
+#mainrec{
+display: block;
+position: relative;
+height: auto;
+width: auto;
+justify-content: center;
+align-content: center ;
+z-index: 1000;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.bgpri{
+    background-color: #F9F1E6;
+}
+
+.bgbro{
+    background-color: #7C6850;
+}
+
+.textpri{
+    color: #F9F1E6;
+}
+
+.textbro{
+    color: #7C6850;
+}
+
+#rec{
+position: absolute;
+height: 1008px;
+width: 100%;
+left: 0px;
+top: 70px;
+z-index: -1;
+
+
+}
+#nav{
+    display: flex;
+    height: auto;
+    top: 0px;
+    width: 100%;
+}
+
+#mytrip{
+position: absolute; 
+height: 1008px;
+left: 0px;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+background: linear-gradient(178.81deg, #F9F1E6 20%, rgba(249, 241, 230, 0) 56.38%, #FFFFFF 91.08%);
+}
+#located{
+    position: absolute;
+    left: 0px;
+    top: 1008px;
+    height: 400px;
+}
+
+#rooms{
+    background-color: black;
+    position: absolute;
+    left: 0px;
+    top: 1408px;
+}
+
+#menu{
+    background-color: white;
+    position: absolute;
+    left: 0px;
+    top: 2408px;
+    height: 1200px;
+}
+
+.glass{
+background: rgba(255, 255, 255, 0.09);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5.1px);
+-webkit-backdrop-filter: blur(5.1px);
+border: 1px solid rgba(255, 255, 255, 0.06);
+color: white ;
+font-size: xx-small;
+}
+
+#glasstext{
+     position: absolute;
+    left: 0px;
+    top: 3608px;
+    height: 780px;
+}
+
+ 
+#imgwed{
+background-color: white;
+position: absolute;
+left: 0px;
+top: 3608px;
+height: 780px;
+z-index: -99;
+}
+
+footer
+{
+width: 100%;
+display: block;
+position: absolute;
+left: 0px;
+top: 4300px;
+background-color: #F9F1E6;
+}
+ 
+.copy{
+    border-top: 2px solid black;
+}
+
+
+
+@media only screen and (max-width: 600px){
+  body {
+    font-size: xx-small;
+ }
+ 
+ #mainrec{
+    height: auto;
+ }
+
+
+ #nav{
+  display: none;
+ }
+
+
+  #rec{
+  top: 15px;
+  height: 500px;
+  }
+ 
+  #located{
+    height: 200px;
+    top: 400px;
+    font-size:x-small;
+
+  }
+ 
+ #rooms{
+    top: 1170px;
+ }
+
+
+  #menu{
+    display: flex;
+    flex-wrap: wrap;
+    top: 1800px;
+    font-size: medium;
+  }
+
+  #glasstext{
+    z-index: 11;
+    top: 4830px;
+    height: 650px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start ;
+    justify-content: start;
+    width: 25%;
+    height: 100%;
+  }
+
+  
+  #imgwed{
+ background:transparent;
+  position: absolute;
+  left: 0px;
+  top: 4450px;
+  z-index: 10px;
+  }
+
+  footer{
+    
+    top:5200px;
+  }
+
+#testfooter{
+  font-size: medium;
+  height: auto;
+  width: 100%;
+  width: min-content;
+}
+
+
+}
+
+
+
+@media only screen and (min-width: 768px) {
+  body {
+    font-size: medium;
+ }
+ 
+ #mainrec{
+    height: auto;
+ }
+
+
+  #rec{
+  top: 50px;
+  height: 500px;
+  }
+ 
+  #located{
+    height: 200px;
+    top: 530px;
+    font-size:x-small;
+
+  }
+ 
+ #rooms{
+    top: 1000px;
+
+ }
+
+  #menu{
+    display: flex;
+    flex-wrap: wrap;
+    top: 1900px;
+    height: 1000px;
+    font-size: medium;
+  }
+
+  
+  #glasstext{
+    z-index: 11;
+    top: 3080px;
+    
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start ;
+    justify-content: start;
+    height: 100%;
+  }
+
+  
+  #imgwed{
+ background:transparent;
+  position: absolute;
+  left: 0px;
+  top: 2700px;
+  z-index: 10px;
+  }
+
+  footer{
+    top:3300px;
+  }
+
+}
+
+
+
+@media only screen and (min-width: 1200px){
+
+#mainrec{
+display: block;
+position: relative;
+height: auto;
+width: auto;
+justify-content: center;
+align-content: center ;
+z-index: 1000;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.bgpri{
+    background-color: #F9F1E6;
+}
+
+.bgbro{
+    background-color: #7C6850;
+}
+
+.textpri{
+    color: #F9F1E6;
+}
+
+.textbro{
+    color: #7C6850;
+}
+
+#rec{
+position: absolute;
+height: 1008px;
+width: 100%;
+left: 0px;
+top: 70px;
+z-index: -1;
+
+
+}
+#nav{
+    height: 70px;
+    top: 0px;
+    width: 100%;
+}
+
+#mytrip{
+position: absolute; 
+height: 1008px;
+left: 0px;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+background: linear-gradient(178.81deg, #F9F1E6 20%, rgba(249, 241, 230, 0) 56.38%, #FFFFFF 91.08%);
+}
+#located{
+    position: absolute;
+    left: 0px;
+    top: 1008px;
+    height: 400px;
+}
+
+#rooms{
+    background-color: black;
+    position: absolute;
+    left: 0px;
+    top: 1408px;
+}
+
+#menu{
+    background-color: white;
+    position: absolute;
+    left: 0px;
+    top: 2408px;
+    height: 1200px;
+}
+
+.glass{
+background: rgba(255, 255, 255, 0.09);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5.1px);
+-webkit-backdrop-filter: blur(5.1px);
+border: 1px solid rgba(255, 255, 255, 0.06);
+color: white ;
+font-size: xx-small;
+}
+
+#glasstext{
+     position: absolute;
+    left: 0px;
+    top: 3608px;
+    height: 780px;
+}
+
+ 
+#imgwed{
+background-color: white;
+position: absolute;
+left: 0px;
+top: 3608px;
+height: 780px;
+z-index: -99;
+}
+
+footer
+{
+width: 100%;
+display: block;
+position: absolute;
+left: 0px;
+top: 4300px;
+background-color: #F9F1E6;
+}
+ 
+.copy{
+    border-top: 2px solid black;
+}
+}
